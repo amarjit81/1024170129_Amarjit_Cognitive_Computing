@@ -1,0 +1,49 @@
+import numpy as np
+
+print("Question 1: Creating numpy array")
+a = np.array([0, 1, 2, 3, 4])
+print(a)
+print(type(a))
+
+print("\nQuestion 2: Array properties")
+print("Data type:", a.dtype)
+print("Size:", a.size)
+print("Dimensions:", a.ndim)
+print("Shape:", a.shape)
+
+print("\nQuestion 3: Indexing and slicing")
+print("First element:", a[0])
+print("Last element:", a[-1])
+print("Elements from index 1 to 3:", a[1:4])
+print("Alternate elements:", a[::2])
+
+print("\nQuestion 4: Python list and numpy array")
+my_list = [0, 1, 2, 3, 4]
+my_array = np.array(my_list)
+print("List:", my_list)
+print("Array:", my_array)
+print("List multiplied by 2:", my_list * 2)
+print("Array multiplied by 2:", my_array * 2)
+
+print("\nQuestion 5: Element wise multiplication")
+x = np.array([1, 2, 3, 4, 5])
+y = np.array([10, 20, 30, 40, 50])
+print("x:", x)
+print("y:", y)
+print("Result:", x * y)
+
+print("\nQuestion 6: Vector addition")
+u = np.array([1, 0])
+v = np.array([0, 1])
+print("u + v =", u + v)
+
+print("\nQuestion 7: Vector subtraction")
+print("u - v =", u - v)
+
+print("\nQuestion 8: Scalar multiplication")
+vector = np.array([1, 2])
+print("2 x vector =", 2 * vector)
+
+print("\nQuestion 9: Why NumPy is faster")
+print("NumPy is faster because it performs operations on the whole array")
+print("instead of running a separate Python loop for every element")
